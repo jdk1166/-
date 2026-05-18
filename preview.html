@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>강진 1박2일 효도여행</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Pretendard', sans-serif;
+    background:#f5f7fa;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:2.4rem;
+    margin-bottom:10px;
+}
+
+header p{
+    opacity:0.9;
+    font-size:1.05rem;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.day-title{
+    font-size:1.8rem;
+    color:#1e3c72;
+    margin-bottom:20px;
+    border-left:6px solid #2a5298;
+    padding-left:12px;
+}
+
+.section-title{
+    font-size:1.3rem;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.place{
+    background:#fafafa;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid #eee;
+    transition:0.3s;
+}
+
+.place:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.place img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.place-content{
+    padding:18px;
+}
+
+.place h3{
+    margin-bottom:10px;
+    color:#1e3c72;
+}
+
+.badge{
+    display:inline-block;
+    background:#e8f0ff;
+    color:#1e3c72;
+    padding:6px 10px;
+    border-radius:20px;
+    font-size:0.85rem;
+    margin-bottom:12px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+.timeline{
+    margin-top:20px;
+}
+
+.timeline-item{
+    display:flex;
+    gap:15px;
+    margin-bottom:18px;
+    align-items:flex-start;
+}
+
+.time{
+    min-width:90px;
+    background:#2a5298;
+    color:white;
+    padding:8px 12px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:600;
+}
+
+.tip-box{
+    background:#fff7df;
+    border-left:6px solid #f4c542;
+    padding:20px;
+    border-radius:14px;
+}
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    color:#777;
+    font-size:0.9rem;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:1.8rem;
+    }
+
+    .timeline-item{
+        flex-direction:column;
+    }
+
+    .time{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>전남 강진 1박2일 효도여행</h1>
+    <p>80대 어머니와 함께하는 편안한 가족 여행 코스</p>
+</header>
+
+<div class="container">
+
+    <!-- DAY 1 -->
+    <div class="card">
+        <div class="day-title">DAY 1</div>
+
+        <div class="grid">
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="강진만 생태공원">
+                <div class="place-content">
+                    <div class="badge">추천 산책 코스</div>
+                    <h3>강진만 생태공원</h3>
+                    <ul>
+                        <li>평탄한 데크길</li>
+                        <li>어르신 걷기 편함</li>
+                        <li>벤치와 휴식 공간 많음</li>
+                        <li>갈대와 바다 풍경 감상</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="남도 한정식">
+                <div class="place-content">
+                    <div class="badge">점심 추천</div>
+                    <h3>남도 한정식</h3>
+                    <ul>
+                        <li>반찬 종류 다양</li>
+                        <li>부드러운 남도 음식</li>
+                        <li>가족 단위 식사 추천</li>
+                        <li>입식 자리 요청 권장</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="영랑생가">
+                <div class="place-content">
+                    <div class="badge">감성 여행지</div>
+                    <h3>영랑생가</h3>
+                    <ul>
+                        <li>고즈넉한 한옥 분위기</li>
+                        <li>짧은 동선</li>
+                        <li>사진 찍기 좋음</li>
+                        <li>부모님 만족도 높음</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="한옥 숙소">
+                <div class="place-content">
+                    <div class="badge">숙소 추천</div>
+                    <h3>강진 달빛한옥마을</h3>
+                    <ul>
+                        <li>조용하고 편안함</li>
+                        <li>효도여행 분위기</li>
+                        <li>전통 한옥 감성</li>
+                        <li>휴식 중심 숙소</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="card">
+        <div class="day-title">DAY 2</div>
+
+        <div class="grid">
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="가우도">
+                <div class="place-content">
+                    <div class="badge">바다 드라이브</div>
+                    <h3>가우도 청자다리</h3>
+                    <ul>
+                        <li>차량 이동 중심</li>
+                        <li>바다 풍경 감상</li>
+                        <li>걷는 거리 짧음</li>
+                        <li>사진 명소</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061" alt="설성식당">
+                <div class="place-content">
+                    <div class="badge">점심 맛집</div>
+                    <h3>설성식당</h3>
+                    <ul>
+                        <li>강진 대표 맛집</li>
+                        <li>돼지불고기 유명</li>
+                        <li>남도 반찬 풍성</li>
+                        <li>부모님 선호도 높음</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 일정 요약 -->
+    <div class="card">
+        <div class="section-title">여행 일정 요약</div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="time">DAY1 오전</div>
+                <div>강진 도착 → 강진만 생태공원 산책</div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">DAY1 점심</div>
+                <div>남도 한정식 식사</div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">DAY1 오후</div>
+                <div>영랑생가 방문 → 한옥 숙소 체크인</div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">DAY1 저녁</div>
+                <div>갈비 또는 곰탕 저녁 식사</div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">DAY2 오전</div>
+                <div>가우도 바다 드라이브</div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">DAY2 점심</div>
+                <div>설성식당 식사 후 귀가</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 여행 팁 -->
+    <div class="card">
+        <div class="section-title">효도여행 팁</div>
+
+        <div class="tip-box">
+            <ul>
+                <li>어머니용 작은 방석 준비 추천</li>
+                <li>차량용 목쿠션 있으면 편안함</li>
+                <li>미끄럼 적은 운동화 추천</li>
+                <li>입식 식당 위주 예약 추천</li>
+                <li>오후에는 충분한 휴식 시간 확보</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    전남 강진 1박2일 가족 효도여행 플래너
+</footer>
+
+</body>
+</html>
